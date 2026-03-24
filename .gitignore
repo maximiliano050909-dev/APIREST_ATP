@@ -1,0 +1,24 @@
+# Entorno virtual
+venv/
+.venv/
+
+# Variables de entorno (MUY IMPORTANTE)
+.env
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos de base de datos (si usas SQLite)
+*.db
+
+# Configuración de VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
